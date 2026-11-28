@@ -118,7 +118,7 @@ add_custom_target(JLink_FLASH
         -File "${CMAKE_CURRENT_SOURCE_DIR}/User_Debug/jlink_details.ps1"
         -JFlashExe "${JFLASH_EXE}"
         -Project "${JFLASH_PROJECT}"
-        -Hex "${JFLASH_ELF}"
+        -Elf "${JFLASH_ELF}"
         -LogFile "${JFLASH_LOG}"
 
     DEPENDS ${CMAKE_PROJECT_NAME}
